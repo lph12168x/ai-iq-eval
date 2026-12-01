@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">A pelican riding a bicycle</title>
+  <desc id="desc">A cheerful pelican pedals along a sunny coastal road. Its feet stay on the turning pedals while the bicycle wheels spin.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b7e6e7"/>
+      <stop offset="1" stop-color="#f7ead1"/>
+    </linearGradient>
+    <linearGradient id="feathers" x2="0.8" y2="1">
+      <stop stop-color="#fffdf4"/>
+      <stop offset="1" stop-color="#e6dfcb"/>
+    </linearGradient>
+    <linearGradient id="bill" x2="0" y2="1">
+      <stop stop-color="#ffca62"/>
+      <stop offset="1" stop-color="#ed8050"/>
+    </linearGradient>
+    <clipPath id="scene"><rect width="960" height="640"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#scene)">
+    <rect width="960" height="640" fill="url(#sky)"/>
+    <circle cx="790" cy="112" r="48" fill="#ffd77d"/>
+    <circle cx="790" cy="112" r="64" fill="none" stroke="#ffd77d" stroke-width="3" opacity=".38"/>
+
+    <g class="cloud-drift" fill="#fffdf5" opacity=".82">
+      <path d="M92 130c5-20 33-25 47-9 12-24 51-17 52 10 25-4 32 27 4 29H106c-23-1-27-22-14-30z"/>
+      <path d="M650 208c4-16 27-20 38-7 10-19 41-13 42 9 20-3 25 22 3 24h-71c-20-1-24-19-12-26z" opacity=".72"/>
+    </g>
+
+    <path d="M0 340c150-48 283-8 423-22 170-17 331-59 537-14v175H0z" fill="#a8cbb9" opacity=".66"/>
+    <path d="M0 388c186-47 312-3 483-20 185-19 336-42 477-8v157H0z" fill="#75a99a" opacity=".43"/>
+    <path d="M0 520h960v120H0z" fill="#e6b77f"/>
+    <path d="M0 520h960" stroke="#fff0d6" stroke-width="6" opacity=".8"/>
+    <ellipse cx="470" cy="526" rx="270" ry="20" fill="#284b50" opacity=".16"/>
+    <g class="road-stripes" fill="#fff0d2" opacity=".9">
+      <path d="M40 570h108v10H40zM220 570h108v10H220zM400 570h108v10H400zM580 570h108v10H580zM760 570h108v10H760zM940 570h108v10H940z"/>
+    </g>
+    <text x="48" y="70" fill="#48706b" font-family="system-ui,sans-serif" font-size="13" letter-spacing="3" opacity=".78">COASTAL CRUISE</text>
+
+    <!-- Wheels: the rims stay still in the frame while the spokes rotate. -->
+    <g transform="translate(270 458)">
+      <circle r="82" fill="#f8f4e8" stroke="#29464c" stroke-width="12"/>
+      <circle r="70" fill="none" stroke="#98aaa0" stroke-width="2"/>
+      <g stroke="#6b8987" stroke-width="2.5" opacity=".84">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.2s" repeatCount="indefinite"/>
+        <path d="M0-69V69M-69 0H69M-49-49L49 49M49-49L-49 49M-27-64L27 64M27-64L-27 64M-64-27L64 27M64-27L-64 27"/>
+      </g>
+      <circle r="8" fill="#ef9853" stroke="#29464c" stroke-width="3"/>
+    </g>
+    <g transform="translate(672 458)">
+      <circle r="82" fill="#f8f4e8" stroke="#29464c" stroke-width="12"/>
+      <circle r="70" fill="none" stroke="#98aaa0" stroke-width="2"/>
+      <g stroke="#6b8987" stroke-width="2.5" opacity=".84">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.2s" repeatCount="indefinite"/>
+        <path d="M0-69V69M-69 0H69M-49-49L49 49M49-49L-49 49M-27-64L27 64M27-64L-27 64M-64-27L64 27M64-27L-64 27"/>
+      </g>
+      <circle r="8" fill="#ef9853" stroke="#29464c" stroke-width="3"/>
+    </g>
+
+    <!-- Far leg: the 25 sampled poses follow the opposite pedal around the crank. -->
+    <path d="M 414 278 L 509.3 366.4 L 435 458" fill="none" stroke="#c77a43" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="d" dur="1.8s" repeatCount="indefinite" calcMode="linear" values="M 414 278 L 509.3 366.4 L 435 458;M 414 278 L 514.4 360.6 L 436.2 448.9;M 414 278 L 519.7 353.7 L 439.7 440.5;M 414 278 L 524.8 346.1 L 445.3 433.3;M 414 278 L 529.3 338.1 L 452.5 427.7;M 414 278 L 532.9 330.6 L 460.9 424.2;M 414 278 L 535.3 324.7 L 470 423;M 414 278 L 536.6 321.2 L 479.1 424.2;M 414 278 L 536.9 320.5 L 487.5 427.7;M 414 278 L 536.1 322.7 L 494.7 433.3;M 414 278 L 534.2 327.5 L 500.3 440.5;M 414 278 L 531.2 334.2 L 503.8 448.9;M 414 278 L 527.1 342.1 L 505 458;M 414 278 L 521.9 350.5 L 503.8 467.1;M 414 278 L 516 358.6 L 500.3 475.5;M 414 278 L 509.9 365.7 L 494.7 482.7;M 414 278 L 504.3 371.5 L 487.5 488.3;M 414 278 L 499.8 375.6 L 479.1 491.8;M 414 278 L 496.9 378.1 L 470 493;M 414 278 L 495.8 379.1 L 460.9 491.8;M 414 278 L 496.2 378.7 L 452.5 488.3;M 414 278 L 498 377.2 L 445.3 482.7;M 414 278 L 500.9 374.6 L 439.7 475.5;M 414 278 L 504.8 371 L 436.2 467.1;M 414 278 L 509.3 366.4 L 435 458"/>
+    </path>
+
+    <!-- Bicycle frame -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#29464c" stroke-width="15">
+        <path d="M270 458L394 337L470 458L270 458M394 337L578 326L470 458M578 326L600 357L672 458M600 357L592 326"/>
+      </g>
+      <g stroke="#e8794f" stroke-width="8">
+        <path d="M270 458L394 337L470 458L270 458M394 337L578 326L470 458M578 326L600 357L672 458M600 357L592 326"/>
+      </g>
+      <path d="M394 337L383 319M357 318H414" stroke="#29464c" stroke-width="11"/>
+      <path d="M383 316q15-12 34 0l-4 8h-33z" fill="#29464c" stroke="none"/>
+      <path d="M592 326L603 298M601 301h40q10 0 10 10v4" stroke="#29464c" stroke-width="8"/>
+      <path d="M592 326L603 298" stroke="#e8794f" stroke-width="4"/>
+      <path d="M392 336L387 328" stroke="#f4b762" stroke-width="4"/>
+    </g>
+
+    <!-- Near leg, with the foot endpoint tracking its pedal. -->
+    <path d="M 427 272 L 535.3 343.9 L 505 458" fill="none" stroke="#e18b47" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="d" dur="1.8s" repeatCount="indefinite" calcMode="linear" values="M 427 272 L 535.3 343.9 L 505 458;M 427 272 L 529.5 351.9 L 503.8 467.1;M 427 272 L 523 359.7 L 500.3 475.5;M 427 272 L 516.1 366.7 L 494.7 482.7;M 427 272 L 509.6 372.4 L 487.5 488.3;M 427 272 L 504.3 376.5 L 479.1 491.8;M 427 272 L 500.7 379.1 L 470 493;M 427 272 L 499.1 380.2 L 460.9 491.8;M 427 272 L 499.3 380 L 452.5 488.3;M 427 272 L 501.1 378.8 L 445.3 482.7;M 427 272 L 504.1 376.6 L 439.7 475.5;M 427 272 L 508.2 373.5 L 436.2 467.1;M 427 272 L 513 369.5 L 435 458;M 427 272 L 518.5 364.4 L 436.2 448.9;M 427 272 L 524.3 358.2 L 439.7 440.5;M 427 272 L 530.1 351.2 L 445.3 433.3;M 427 272 L 535.4 343.7 L 452.5 427.7;M 427 272 L 539.9 336.5 L 460.9 424.2;M 427 272 L 543.1 330.4 L 470 423;M 427 272 L 545.1 326.4 L 479.1 424.2;M 427 272 L 545.7 325 L 487.5 427.7;M 427 272 L 545 326.5 L 494.7 433.3;M 427 272 L 543.1 330.5 L 500.3 440.5;M 427 272 L 539.8 336.6 L 503.8 448.9;M 427 272 L 535.3 343.9 L 505 458"/>
+    </path>
+
+    <!-- Crank and feet: both pedals rotate together; shoes are fixed to the pedals. -->
+    <g transform="translate(470 458)">
+      <g stroke="#29464c" stroke-width="7" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.8s" repeatCount="indefinite"/>
+        <path d="M0 0L35 0M0 0L-35 0"/>
+        <circle r="11" fill="#f4b762" stroke="#29464c" stroke-width="4"/>
+        <g transform="translate(35 0)">
+          <path d="M-10 2H10" stroke="#29464c" stroke-width="8"/>
+          <path d="M-11-8Q-3-12 5-8L15-10 25-5 15 0 25 4 12 8 2 5-8 9-14 3Z" fill="#f2a752" stroke="#a75b3c" stroke-width="2.5" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(-35 0)">
+          <path d="M-10 2H10" stroke="#29464c" stroke-width="8"/>
+          <path d="M-11-8Q-3-12 5-8L15-10 25-5 15 0 25 4 12 8 2 5-8 9-14 3Z" fill="#e18b47" stroke="#a75b3c" stroke-width="2.5" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Pelican rider -->
+    <g>
+      <path d="M360 253q-22 8-35 27 23 1 39-14M365 270q-23 15-29 32 25-4 41-23" fill="#f7f2e5" stroke="#d4cbb7" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M357 249c7-42 50-68 99-56 43 10 68 43 57 76-10 31-53 48-101 35-42-11-62-29-55-55z" fill="url(#feathers)" stroke="#d3cbb9" stroke-width="3"/>
+      <path d="M376 254q35-33 90-19-12 36-57 47-24 5-33-9z" fill="#c9d8ce" stroke="#b5c8bd" stroke-width="2"/>
+      <path d="M389 259q28-12 60-21M399 273q31-12 53-23M410 284q23-9 37-19" fill="none" stroke="#f7f2e5" stroke-width="4" stroke-linecap="round"/>
+      <path d="M450 222c19-20 17-50 34-70 11-14 32-18 47-7 17 13 14 38-1 56-12 14-15 30-6 48l-30 13c-9-19-26-27-44-40z" fill="url(#feathers)" stroke="#d3cbb9" stroke-width="3"/>
+      <path d="M489 154c5-24 31-34 51-21 16 11 16 34 3 48-13 14-36 14-49 2-8-7-9-19-5-29z" fill="#fffdf4" stroke="#d3cbb9" stroke-width="3"/>
+      <path d="M500 132q18-26 44-10l9 16q-23-7-47 8z" fill="#3c6262" stroke="#29464c" stroke-width="3"/>
+      <path d="M504 139q22-11 44-2" fill="none" stroke="#f4b762" stroke-width="4" stroke-linecap="round"/>
+      <path d="M536 153q17-12 38-6l79 20q12 4 1 12l-78 25q-20 6-30-11l-13-21q-7-12 3-19z" fill="url(#bill)" stroke="#c86d48" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M542 170q42 14 102 5-20 22-72 28-19 2-29-14z" fill="#e87c52" opacity=".84"/>
+      <path d="M546 158q31 8 66 20" fill="none" stroke="#ffe2a4" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+      <circle cx="526" cy="155" r="4" fill="#29464c"/>
+      <circle cx="527" cy="154" r="1.2" fill="#fff"/>
+      <path d="M474 193q14 11 29 1l7 13q-19 12-39-1z" fill="#e8794f"/>
+      <path d="M490 204l-8 25 18-10 4-18z" fill="#e8794f"/>
+      <!-- A long wing reaches toward the handlebar. -->
+      <path d="M408 234q36-31 70-11 51 18 111 74-57-15-92-37-35 23-79 5-18-8-10-31z" fill="#d5e1d7" stroke="#aebfb5" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M420 244q58 13 142 53M431 258q60 8 116 36M445 272q43 3 83 18" fill="none" stroke="#f8f4e8" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <style>
+    .cloud-drift { animation: cloud-drift 28s linear infinite; }
+    .road-stripes { animation: road-roll 1.2s linear infinite; }
+    @keyframes cloud-drift { to { transform: translateX(-120px); } }
+    @keyframes road-roll { to { transform: translateX(-180px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .cloud-drift, .road-stripes { animation-duration: 60s; }
+    }
+  </style>
+</svg>
